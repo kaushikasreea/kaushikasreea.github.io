@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="940" height="650" viewBox="0 0 940 650">
+  <title>Portfolio icon reference</title>
+  <defs>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4.2c0 .9.7 1.6 1.6 1.6h12.8c.9 0 1.6-.7 1.6-1.6V15"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.8" width="19" height="14.4" rx="2.3"/><path d="m3.4 6.2 7.5 5.9a1.8 1.8 0 0 0 2.2 0l7.5-5.9"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M4 2.2h16c1.1 0 1.8.7 1.8 1.8v16c0 1.1-.7 1.8-1.8 1.8H4c-1.1 0-1.8-.7-1.8-1.8V4c0-1.1.7-1.8 1.8-1.8Zm3 2.7a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5ZM5.5 9.8H8.4v9H5.5zM10.3 9.8v9h2.9v-4.6q0-2.2 1.8-2.2t1.6 2.2v4.6h2.9v-5.4q0-3.9-3.4-3.9-2 0-3.1 1.6V9.8Z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="chip" viewBox="0 0 40 40"><rect x="7.6" y="7.6" width="24.8" height="24.8" rx="4"/><rect x="13.8" y="13.8" width="12.4" height="12.4" rx="1.8"/><path d="M13 3v4m7-4v4m7-4v4M13 33v4m7-4v4m7-4v4M3 13h4m-4 7h4m-4 7h4m26-14h4m-4 7h4m-4 7h4"/></symbol>
+    <symbol id="stack" viewBox="0 0 40 40"><path d="M3 12 20 4l17 8-17 8zM3 20l17 8 17-8M3 28l17 8 17-8"/></symbol>
+    <symbol id="scope" viewBox="0 0 40 40"><rect x="3.5" y="6.5" width="33" height="23.5" rx="3.5"/><path d="M15 35h10M20 30v5M8 19h5l3-6 5 12 3-6h8"/></symbol>
+    <symbol id="wafer" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16"/><path d="m6 12 22 22M12 6l22 22M21 4l15 15M4 21l15 15m-6-2 21-21M6 27 27 6M4 19 19 4m2 32 15-15"/></symbol>
+    <symbol id="wave" viewBox="0 0 46 18"><path d="M1 10h8V3h8v12h9V5h8v5h11"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect width="12" height="14" x="8.5" y="7" rx="2"/><path d="M5.5 17H5a2 2 0 0 1-2-2V5q0-2 2-2h9q2 0 2 1.5"/></symbol>
+    <symbol id="book" viewBox="0 0 32 32"><path d="m2 12 14-7 14 7-14 7-14-7ZM7 15v7q8 7 18 0v-7m4-2v9"/></symbol>
+    <symbol id="cert" viewBox="0 0 32 32"><circle cx="16" cy="12" r="9"/><path d="m12 12 3 3 5-6M11 20l-2 9 7-3 7 3-2-9"/></symbol>
+    <symbol id="logo" viewBox="0 0 76 44"><path d="M5 4v36M33 4 12 22l20 18" stroke="currentColor" stroke-width="7.4" stroke-linejoin="round"/><path d="M72 7H48q-9 0-9 7t9 7h12q9 0 9 8t-9 8H39" stroke="#0068ba" stroke-width="7.4"/></symbol>
+    <symbol id="half" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 0 0 17Z" fill="currentColor"/></symbol>
+    <symbol id="layers" viewBox="0 0 40 40"><rect x="4" y="6" width="23" height="21" rx="4"/><path d="M8 18h4v-6h6v7h4"/><circle cx="26" cy="26" r="10" fill="#ffffff"/><path d="m21.5 26 3 3 6-6"/></symbol>
+    <symbol id="top" viewBox="0 0 24 24"><path d="M12 20V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="tick" viewBox="0 0 24 24"><path d="m4 12 5 5 11-11"/></symbol>
+    <symbol id="open" viewBox="0 0 24 24"><path d="M13 4h7v7M20 4 9 15M9 5H5a1 1 0 0 0-1 1v13a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-5"/></symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m5 19 8-8 7 7"/></symbol>
+    <symbol id="tools" viewBox="0 0 24 24"><path d="m4 6 4 4-4 4m7 1h7"/><rect x="1" y="2" width="22" height="19" rx="4"/></symbol>
+    <symbol id="formal" viewBox="0 0 40 40"><path d="M20 3 6 9v10c0 9 7 14 14 18 7-4 14-9 14-18V9Z"/><path d="m13 19 5 5 9-10"/></symbol>
+  </defs>
+  <rect width="100%" height="100%" fill="#f5f7fb"/>
+  <path d="M0 0h940v74H0z" fill="#101b36"/>
+  <text x="28" y="46" font-family="Arial, sans-serif" font-weight="bold" font-size="24" fill="white">Portfolio icons</text>
+  <text x="912" y="44" font-family="monospace" font-size="15" fill="#42c5ff" text-anchor="end">26 SVG SYMBOLS</text>
+  <g transform="translate(23 94)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#download" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#download</text>
+  </g>
+  <g transform="translate(173 94)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#mail" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#mail</text>
+  </g>
+  <g transform="translate(323 94)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#linkedin" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#linkedin</text>
+  </g>
+  <g transform="translate(473 94)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#pin" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#pin</text>
+  </g>
+  <g transform="translate(623 94)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#chip" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#chip</text>
+  </g>
+  <g transform="translate(773 94)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#stack" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#stack</text>
+  </g>
+  <g transform="translate(23 200)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#scope" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#scope</text>
+  </g>
+  <g transform="translate(173 200)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#wafer" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#wafer</text>
+  </g>
+  <g transform="translate(323 200)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#wave" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#wave</text>
+  </g>
+  <g transform="translate(473 200)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#copy" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#copy</text>
+  </g>
+  <g transform="translate(623 200)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#book" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#book</text>
+  </g>
+  <g transform="translate(773 200)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#cert" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#cert</text>
+  </g>
+  <g transform="translate(23 306)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#logo" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#logo</text>
+  </g>
+  <g transform="translate(173 306)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#half" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#half</text>
+  </g>
+  <g transform="translate(323 306)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#layers" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#layers</text>
+  </g>
+  <g transform="translate(473 306)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#top" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#top</text>
+  </g>
+  <g transform="translate(623 306)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#right" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#right</text>
+  </g>
+  <g transform="translate(773 306)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#left" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#left</text>
+  </g>
+  <g transform="translate(23 412)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#down" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#down</text>
+  </g>
+  <g transform="translate(173 412)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#tick" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#tick</text>
+  </g>
+  <g transform="translate(323 412)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#open" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#open</text>
+  </g>
+  <g transform="translate(473 412)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#zoom" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#zoom</text>
+  </g>
+  <g transform="translate(623 412)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#close" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#close</text>
+  </g>
+  <g transform="translate(773 412)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#image" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#image</text>
+  </g>
+  <g transform="translate(23 518)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#tools" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#tools</text>
+  </g>
+  <g transform="translate(173 518)">
+    <rect width="142" height="98" rx="10" fill="white" stroke="#d3ddeb"/>
+    <use xlink:href="#formal" x="39" y="15" width="64" height="38" color="#0068ba" fill="none" stroke="#0068ba" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="71" y="78" text-anchor="middle" font-family="monospace" font-size="14" fill="#112955">#formal</text>
+  </g>
+</svg>
