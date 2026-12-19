@@ -22,3 +22,17 @@ When a regression fails, I trace the waveform back to the first point where the 
 
 **Languages and methods** · SystemVerilog, Verilog, C, UVM, UVM RAL, SVA  
 **Tools** · JasperGold, QuestaSim, SimVision, vManager, Git
+
+## Maintaining this portfolio
+
+[Start a handover](docs/CHATGPT_HANDOFF.md) · [Contributor guide](AGENTS.md) · [Development history](docs/DEVELOPMENT_HISTORY.md)
+
+| I want to… | Guide |
+| --- | --- |
+| Find the source for a section or interaction | [Architecture](docs/ARCHITECTURE.md) |
+| Adjust colors, typography or the portrait | [Design system](docs/DESIGN_SYSTEM.md) |
+| Locate photos, icons, fonts, logos and the résumé | [Asset guide](docs/ASSET_GUIDE.md) |
+| Test, publish or revert an update | [Maintenance](docs/MAINTENANCE.md) |
+| Plan the next addition | [Roadmap](docs/ROADMAP.md) |
+
+The root files run directly on GitHub Pages. To preview locally, run `python3 -m http.server 8000 --bind 127.0.0.1` and open [localhost](http://127.0.0.1:8000/). Run `python3 docs/check_site.py` for the static checks.
