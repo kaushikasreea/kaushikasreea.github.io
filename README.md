@@ -6,7 +6,7 @@ I verify ASIC and SoC designs using SystemVerilog, UVM and formal methods. At Ed
 
 A register can read back the value I wrote even when the block ignores it. I pair UVM register sequences with assertions to check both the stored value and the behavior it should trigger.
 
-[Portfolio](https://dvdeck.io/kaushika/) · [Verification projects](https://dvdeck.io/kaushika/#projects) · [LinkedIn](https://www.linkedin.com/in/kaushika-sree-a-71639411a/)
+[Portfolio](https://dvdeck.io/kaushika/) · [Verification projects](https://dvdeck.io/kaushika/#projects) · [LinkedIn](https://www.linkedin.com/in/kaushikasreea/)
 
 ## Selected verification work
 
