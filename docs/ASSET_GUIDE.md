@@ -2,7 +2,7 @@
 
 [Handoff](CHATGPT_HANDOFF.md) · [Published assets](../assets/) · [Design system](DESIGN_SYSTEM.md)
 
-The migration kept 19 files under `assets/`. The site depends on those files and the markup in `index.html`. The three design references below live in `docs/` and can be downloaded independently.
+The site uses the files in `assets/` and the markup in `index.html`. The reference artwork below lives in `docs/`.
 
 ## Design references
 
@@ -22,21 +22,17 @@ The live SVG definitions are in [index.html](../index.html). Edit those definiti
 | --- | --- |
 | [kaushika-v14.webp](../assets/kaushika-v14.webp) | Transparent 1,086 × 1,448 portrait. Referenced by image preload, `og:image`, the hero SVG image and four post avatars. For the approved contrast and fabric treatment see [the filter notes](DESIGN_SYSTEM.md). |
 | [ks-v9.svg](../assets/ks-v9.svg) | Transparent browser icon with a dark-tab media query. The page logo uses the separate inline `#logo` symbol. |
-| [ms-v12.svg](../assets/ms-v12.svg) and [nxp-v12.svg](../assets/nxp-v12.svg) | Vector marks linking to `#microsoft` and `#nxp`. Check the light and dark behavior. |
-| [blue-cheetah-v12.jpg](../assets/blue-cheetah-v12.jpg) | 800 × 600 image cropped in an inline SVG. `#bc-art`, `#bc-mono` and `#bc-colour` control the dark-surface versions. |
 
 ## Professional highlights
 
-| Source and size | Placement |
+| Source | Placement |
 | --- | --- |
-| [office.jpg](../assets/office.jpg) · 800 × 600 | Team photograph, visit gallery index 0. |
-| [gathering.jpg](../assets/gathering.jpg) · 800 × 600 | Colleague gathering, index 1. |
-| [visit.jpg](../assets/visit.jpg) · 480 × 640 | Office exterior, index 2. Keep the vertical composition. |
-| [tape-out.jpg](../assets/tape-out.jpg) · 800 × 800 | Original note displayed by two index 3 controls. The banner artwork is inline SVG. The dialog source also occurs in JavaScript. |
+| [exchange.svg](../assets/exchange.svg) | Decorative network globe for the engineering exchange. |
+| [signoff.svg](../assets/signoff.svg) | Decorative chip and checkmark for verification planning. |
 | [formal.jpg](../assets/formal.jpg) · 800 × 1,067 | Book image in the first Technical perspectives card. |
 | [three-cs.jpg](../assets/three-cs.jpg) · 800 × 800 | Original illustration in the second card. The other two cards use linked previews. |
 
-Keep the approved attribution, descriptive alt text and source link with each photo or quote. Confirm permission for new third-party material before publishing. These photos and brand marks have their own rights. The font licenses apply to fonts only.
+Use descriptive alt text for meaningful images and empty alt text for decorative artwork. Review media and metadata for sensitive details. Keep the original source links with the posts. The licenses below apply to fonts only.
 
 ## Fonts
 
@@ -48,14 +44,10 @@ Keep the approved attribution, descriptive alt text and source link with each ph
 
 Head preloads point to DM Sans 400 and Manrope 700. Update them with any relevant `@font-face` change. Keep the corresponding licenses with the distributed files.
 
-## Owner-supplied résumé
+## Résumé requests
 
-[Approved three-page PDF](../assets/Kaushika_Sree_A___Senior_Design_Verification_Engineer_Resume.pdf) · 192,102 bytes at migration
-
-SHA-256 at migration is `51a065f3a6cb68e12247a0edbdfa184ce1fd5dfc3d59293b01a71eb886c58fa9`.
-
-The public exception applies only to the approved document. It contains the updated LinkedIn text and annotation. Keep one PDF with both links pointing to it. A new file needs owner approval for the exact public content. Check its page count, filename, link destination and visual appearance. Avoid copying its body into commits or documentation.
+The two request links open a mail draft. Keep the document outside the public repository.
 
 ## Release ledgers
 
-[RELEASES.csv](RELEASES.csv) lists archive sizes, entry counts and two SHA-256 values per version, one for the whole package and one for its HTML. [RELEASE_FILES.csv](RELEASE_FILES.csv) tracks additions, modifications and removals relative to the preceding package. Paths are relative to the old package’s site folder. Removed rows describe the previous file. These fingerprints let a maintainer check a separately held archive without distributing obsolete files.
+[RELEASES.csv](RELEASES.csv) lists archive sizes, entry counts and two SHA-256 values per version, one for the whole package and one for its HTML. [RELEASE_FILES.csv](RELEASE_FILES.csv) tracks additions, modifications and removals relative to the preceding package. Historical paths for retired private assets use neutral labels. Byte counts and release fingerprints are unchanged. Removed rows describe the previous file. These fingerprints let a maintainer check a separately held archive without distributing obsolete files.

@@ -6,14 +6,14 @@
 
 The original brief was a single page a senior engineer could share with technical leaders and recruiters. Review shifted the emphasis to concrete engineering questions, observations and verification methods. That decision explains why the primary action leads to projects and the résumé sits beside the location and in the footer.
 
-The first 19 versions were reviewed as static packages before the GitHub Pages release. This retrospective compares all 19 ZIPs and records the design decisions behind them. Dates below group archive creation in UTC. The two CSVs identify the archives and file-level changes by SHA-256. An unchanged asset keeps its earlier name. Historical packages remain outside the public repository because they include superseded portraits, links and résumé versions. The first reproducible GitHub site snapshot is [d93cd50](https://github.com/kaushikasreea/kaushikasreea.github.io/tree/d93cd50aa02397e83219033f331dc605c0e80081).
+The first 19 versions were reviewed as static packages before the GitHub Pages release. This retrospective compares all 19 ZIPs and records the design decisions behind them. Dates below group archive creation in UTC. The two CSVs identify the archives and file-level changes by SHA-256. An unchanged asset keeps its earlier name. Historical packages remain outside the public repository because they include superseded portraits, links and résumé versions. The migration established the first GitHub Pages release.
 
 ## 18 December 2026 · Composition and evidence
 
 | Version | Decision and reason | Implementation evidence |
 | --- | --- | --- |
 | V1 | Establish the verification specialty at first glance. A dark hero paired a portrait with circuits. An interactive regulator example illustrated fault testing. | One recommendation, a combined education and certification area, project history, local fonts and an early résumé. The initial files were `styles.css` and `portfolio.js`. |
-| V2 | Make evidence easier to scan. The interactive example competed with the actual projects, so project detail, skills and endorsements took priority. | Four palettes, expanded About and skills, six recommendation quotes, separate Certifications and Education, client visit photos, a tape-out milestone and a floating return control. |
+| V2 | Make evidence easier to scan. The interactive example competed with the actual projects, so project detail, skills and endorsements took priority. | Four palettes, expanded About and skills, six recommendation quotes, separate Certifications and Education, professional milestones and a floating return control. |
 | V3 | Give long recommendations a clear source and use genuine professional material. Revisit the close crop and allow more of the upper body to show. | Source links on recommendation cards, formal verification and three-C’s artwork, a five-option palette experiment and a separate theme bootstrap. |
 | V4 | Use a lower, partly cropped circular frame so the ring sits behind the torso. Improve the opening About paragraph and label the carousel Endorsements. | New cutout, `#endorsements`, Corporate Hybrid and Corporate Dark, plus a short-lived Plum option. |
 | V5 | Align the head with the VLSI label and soften the sudden start of the circuit paths. | Rescaled SVG scene, trace masks, orderly timing tracks and responsive positioning. |
@@ -28,7 +28,7 @@ The first 19 versions were reviewed as static packages before the GitHub Pages r
 | V9 | Give each related pair a consistent navy hero. Remove the box around the favicon and try a lighter same-hue blue. | Shared navy and accent variables, transparent `ks-v9.svg` with a dark-tab override. |
 | V10 | The pale blue looked inactive next to white. Restore visibly blue accents on the navy hero. | Corporate light became `#42c5ff` against `#101b36`. |
 | V11 | Carry the visual emphasis of the teal icons into the corporate version on white. | Corporate Hybrid body accent became `#0068ba`. The header keeps the lighter blue. |
-| V12 | Make client identities recognizable in both hybrid themes while preserving contrast on dark surfaces. | Local Microsoft and NXP vectors, Blue Cheetah artwork, original colors on white and hover reveal on dark. |
+| V12 | Make client identities recognizable in both hybrid themes while preserving contrast on dark surfaces. | Local artwork with a color reveal on dark surfaces. Retired in V20. |
 
 ## 19 December 2026 · Work, portrait and résumé
 
@@ -44,18 +44,15 @@ The first 19 versions were reviewed as static packages before the GitHub Pages r
 
 ## 19 December 2026 · GitHub Pages migration
 
-| Commit | What changed |
-| --- | --- |
-| [800b0e8](https://github.com/kaushikasreea/kaushikasreea.github.io/commit/800b0e89a1a9ea9e22ffa2e7c668a4fff36c0f5a) and [e9d8049](https://github.com/kaushikasreea/kaushikasreea.github.io/commit/e9d8049543b70b28bdb8e69a565bd48155904f71) | Established and revised the repository README. |
-| [4397662](https://github.com/kaushikasreea/kaushikasreea.github.io/commit/439766247d4d1a9b4cb5a82556c01917767c61c4) and [7d4e24a](https://github.com/kaushikasreea/kaushikasreea.github.io/commit/7d4e24a00404efd978938bfa39ff4fbd93c51cef) | Added local fonts and the three font licenses. |
-| [61d2ce7](https://github.com/kaushikasreea/kaushikasreea.github.io/commit/61d2ce7257d05b4906388b7429c502f4c98faae8) | Corrected the README profile link. |
-| [5adfedd](https://github.com/kaushikasreea/kaushikasreea.github.io/commit/5adfedd0cab15d0c3237167bcf3e7ff53b7cde78) | Published the approved images, client marks and three-page PDF. |
-| [d93cd50](https://github.com/kaushikasreea/kaushikasreea.github.io/commit/d93cd50aa02397e83219033f331dc605c0e80081) | Published the root page, stylesheet, script and `.nojekyll` and connected the README to the live portfolio. |
+The V19 migration moved the static site to the repository root, added the canonical URL and updated Open Graph references. It included local fonts, contributor guidance, design references, release ledgers and repeatable checks.
 
-The Pages port moved V19 to the repository root, omitted the preview server’s Apache configuration, added the canonical URL and updated the Open Graph URLs. The body, actions and assets stayed intact. The homepage and 21 linked files were checked against the published files, including both download references and the PDF’s LinkedIn target.
+## 21 December 2026 · V20 · Public portfolio review
 
-## Handover and future entries
+- Reorganized the work around verification questions. Removed organization-specific project attribution, counts, technical identifiers and internal results from the site and its supporting files.
+- Replaced public downloads with email requests. The Europe exchange and verification planning cards use original illustrations and link to the published posts. Endorsements use verbatim excerpts with role-only attribution.
+- Updated `index.html`, `portfolio-v20.css`, `portfolio-v20.js`, assets, README, contributor guides and `check_site.py`. The archive ledger retains the original byte counts and fingerprints with neutral labels for retired media.
+- Checked responsive layouts from 320 to 1920 pixels and tested themes, topic links, disclosures, recommendations, article navigation and contact controls in Chrome. See [deployment history](https://github.com/kaushikasreea/kaushikasreea.github.io/actions) for the Pages run and associated commit.
 
-The public source of truth is [GitHub Pages](https://kaushikasreea.github.io/). The earlier preview was temporary. The move requires no old-domain redirect, external asset bucket or second deployment. This handover adds contributor guidance, design references, a release ledger and repeatable checks without changing the visitor-facing site.
+## Future entries
 
-For the next release, append a dated entry with the request, reason, relevant files, tests, deployment result and commit or pull request link. Keep the original archive ledgers fixed.
+Record the request, changed files, verification and deployment for each release. Preserve the historical fingerprints.

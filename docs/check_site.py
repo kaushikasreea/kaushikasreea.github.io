@@ -98,14 +98,18 @@ def check_local():
     for family in ("manrope", "dm-sans", "dm-mono"):
         require("assets/fonts/" + family + "-LICENSE.txt" in assets, "Missing license " + family)
 
-    downloads = page.select("a", attr="download")
-    require(len(downloads) == 2 and len({a["href"] for a in downloads}) == 1,
-            "Expected two links to a single PDF")
-    pdf = downloads[0]["href"]
-    require({a for a in assets if a.lower().endswith(".pdf")} == {pdf}, "Review public PDFs")
-    require(all(a["download"] == Path(pdf).name for a in downloads), "Download name mismatch")
-    require((ROOT / pdf).read_bytes().startswith(b"%PDF-"), "Invalid PDF signature")
     links = [a["href"] for a in page.select("a", attr="href")]
+    require(not page.select(attr="download") and not list(ROOT.rglob("*.pdf")),
+            "Keep the résumé private")
+    require(not re.search(r"\.pdf\b|\btel:|\bsms:|\b\d+\s+(?:global )?(?:clients|projects)\b",
+                          source, re.I), "Review public contact information and project metrics")
+    contact = page.select("a", cls="primary")
+    addresses = [a["href"] for a in contact if a["href"].startswith("mailto:")]
+    requests = [a["href"] for a in page.select("a", cls="resume-request")]
+    require(len(addresses) == 1 and len(requests) == 2 and len(set(requests)) == 1 and
+            requests[0].startswith(addresses[0] + "?subject=Resume%20request"),
+            "Check email and résumé requests")
+    require("https://github.com/kaushikasreea" in links, "GitHub profile missing")
     require(links.count(PROFILE) == 2, "Check both LinkedIn buttons")
     posts = [a for a in links if a.startswith("https://www.linkedin.com/feed/update/urn:li:activity:")]
     require(len(set(posts)) == len(posts) == 7, "Review post targets")
@@ -115,12 +119,16 @@ def check_local():
             "Review endorsement attributions")
     require([a["data-slide"] for a in page.select(attr="data-slide")] ==
             [str(i) for i in range(len(refs))], "Review endorsement navigation")
-    require([a["data-photo"] for a in page.select(attr="data-photo")] == list("01233"),
-            "Update gallery and lightbox indices together")
+    require(not page.select(attr="data-photo") and not page.select("dialog"),
+            "Review photo controls")
+    require([a["src"] for a in page.select("img", cls="milestone-art")] ==
+            ["assets/exchange.svg", "assets/signoff.svg"], "Review milestone illustrations")
     require(len(page.select(cls="paper")) >= 2, "Post rail needs two cards or a JS change")
-    require(len(page.select("article", cls="project")) == 8, "Review case counts")
-    require([a["href"] for a in page.select("a", cls="client")] ==
-            ["#microsoft", "#nxp", "#blue-cheetah"], "Review client anchors")
+    topics = "registers power safety coverage interfaces training internship".split()
+    require([a["id"] for a in page.select("details", cls="assignment")] == topics and
+            len(page.select("article", cls="project")) == len(topics), "Review public topic links")
+    require(not page.select(cls="client") and not page.select(cls="client-list"),
+            "Review public attribution")
     print("Local checks passed. %d files in assets/." % len(assets), flush=True)
     return sorted(files | assets)
 

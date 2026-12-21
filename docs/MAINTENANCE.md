@@ -8,7 +8,7 @@ Use a clean checkout of the current branch. Check `git status --short` and `git 
 
 ```sh
 python3 docs/check_site.py
-node --check portfolio-v14.js
+node --check portfolio-v20.js
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
@@ -18,21 +18,21 @@ Visit [localhost](http://127.0.0.1:8000/). Stop the server with Ctrl+C. On Windo
 
 | Change | Procedure |
 | --- | --- |
-| Project | Find the applicable `details` under `#project-list`. Give the case a real engineering question, scope, individual actions, evidence and tool tags. Keep approved names, omit timelines and internal identifiers. Reconcile client and case counts across the page and README. |
-| Endorsement | Copy a `.quote.slide`, preserve the source wording and attribution, update labels and count, add the matching zero-based `data-slide` button and keep only the first slide visible at startup. Test variable-height cards. |
-| Visit photo | Update the gallery slide, alternative text and launch label. Update JS dialog indices, wrap counts and both tape-out launch points together. See [interaction contracts](ARCHITECTURE.md). |
-| LinkedIn or email | Check the two profile buttons, six recommendation sources, seven activity links, README and PDF link annotation. Preserve the activity IDs. Keep the visible email and mail action synchronized. |
-| Résumé | Use the approved PDF, update both `href` and `download` attributes if renamed and remove the obsolete public copy. Check both downloads against the original, including links inside the PDF. |
+| Project | Use a neutral subject in `#project-list`. Give the question, actions and tools. Omit engagement counts, proprietary identifiers, architecture details and internal results. Review About, metadata and README together. |
+| Endorsement | Keep the original wording, a professional role and the LinkedIn source. Confirm public use. Check `.quote.slide` labels, visible state, counter and zero-based `data-slide` controls. |
+| Milestone | Use neutral illustrations. Keep source links on LinkedIn. Check file metadata, alt text, hostnames and paths before publication. |
+| LinkedIn or email | Check both profile buttons, six recommendation sources, seven activity links and README. Keep the contact, copy and request addresses synchronized. |
+| Résumé | Keep the file private. Verify that the header area and footer open an email request with the same subject. |
 | Theme or artwork | Change CSS tokens or the inline SVG. Review the [palette and portrait](DESIGN_SYSTEM.md) and regenerate the visual references if needed. |
 | File revision | Follow the current tags in `index.html`. CSS and JavaScript revisions are independent. If renaming, change every reference including preload, Open Graph, documentation and CSS URLs. |
 
 ## Manual acceptance checks
 
-- **Phone** at 360 and 390 px. Check the full portrait, role, hero actions, About disclosure, readable skills rows, touch scrolling, dialog close control and footer. Look for sideways page overflow.
+- **Phone** at 360 and 390 px. Check portrait, role, actions, About disclosure, skills, touch scrolling, email requests and footer. Look for sideways overflow.
 - **Tablet and desktop** around 760/761, 955/956 and 1100/1101 px, then 1440 and 1920 px. Check the menu transition, hero alignment, table and project spacing.
-- **All four themes.** Check contrast on title punctuation, icons and controls. Confirm original client colors on hybrid and hover reveal on dark. Change the theme, reload and check Corporate Hybrid. Check browser Back after leaving the page.
-- **Project links.** Open `#nxp` directly and try the three logos. A second individual selection closes the first. Expand all, collapse all and check scroll position. Try an old `#experience` fragment.
-- **Interactions.** Cycle six endorsements and three visit photos, then open the separate tape-out note. Try swipe, arrow keys, Escape, focus return, the post rail, email copy, résumé links and the return arrow. Check reduced motion.
+- **All four themes.** Check punctuation, icons, illustrations and control contrast. Reload and check Corporate Hybrid. Check browser Back after leaving the page.
+- **Project links.** Try `#safety` and `#experience`. Selecting a second topic closes the first. Expand all, collapse all and check scroll position.
+- **Interactions.** Cycle all endorsements. Try swipe, arrow keys, Escape, the post rail, email copy, résumé requests and the return arrow. Check reduced motion.
 - **External links.** Open relevant LinkedIn sources and check the destination. A sign-in requirement may prevent an anonymous content check. Report any unverifiable target. Review the browser console for new errors.
 
 ## Publish and verify
@@ -42,10 +42,10 @@ Visit [localhost](http://127.0.0.1:8000/). Stop the server with Ctrl+C. On Windo
 3. Match the latest Pages run to the intended commit SHA. Once it succeeds, use a checkout of that exact commit and run `python3 docs/check_site.py --live`. Open [the public page](https://kaushikasreea.github.io/) and repeat the checks relevant to the edit.
 4. Report the commit and deployment result separately. Record behavior changes in [development history](DEVELOPMENT_HISTORY.md). No second hosting upload or redirect is required.
 
-The [checker](check_site.py) reads local source and checks structure, references, theme options, counts, public links and the PDF signature. Live mode compares the homepage, CSS, JS and every file in `assets/` with published bytes. Use a clean checkout with unchanged line endings for a byte comparison. The checker does not run JavaScript, validate PDF annotations or sign in to external services. Intentionally changed counts or routes require a matching review of the checks.
+The [checker](check_site.py) checks structure, links, asset use, topic IDs, the lack of public downloads and request destinations. Live mode compares the page, CSS, JS and assets with published bytes. Use the original Git line endings. Check retired URLs separately. The checker does not run JavaScript or sign in to other services.
 
 ## Recovery
 
 If the deployment fails, inspect its first failed step, the publishing source and case-sensitive paths. If a live file differs, confirm the run SHA and allow the Pages cache to refresh before editing again. A previous successful deployment can still be visible.
 
-For a faulty published change, identify its commit in [history](https://github.com/kaushikasreea/kaushikasreea.github.io/commits/main/). On a clean branch based on current `main`, use `git revert <commit-sha>` for an ordinary commit. Review conflicts, particularly shared assets and recent content, and run the checks again. Publish the reviewed revert through the same workflow. Avoid rewriting shared history or restoring a retired preview archive.
+Fix faults on the current branch, review the changes and repeat the checks. Older releases contain superseded material. Avoid rolling back to versions that would republish private documents, details or photographs.

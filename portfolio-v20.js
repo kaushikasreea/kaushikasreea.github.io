@@ -118,11 +118,14 @@ function openLinkedItem(hash){
   const item=assignments.find(a=>hash==='#'+a.id);
   if(item){displayOne(item);return item}
 }
-$$('.client').forEach(a=>a.addEventListener('click',()=>openLinkedItem(a.hash)));
 function goToHash(){
   const aliases={'#experience':'projects','#timeline':'projects','#credentials':'certifications','#spotlight':'about','#recommendation':'endorsements','#recommendations':'endorsements'};
   const item=openLinkedItem(location.hash)||document.getElementById(aliases[location.hash]);
   if(item)item.scrollIntoView({block:'start'});
+  else if(location.hash && !document.getElementById(location.hash.slice(1))) {
+    // Expired project links land on the topic list without storing former IDs.
+    document.getElementById('projects').scrollIntoView({block:'start'});
+  }
 }
 window.addEventListener('hashchange',goToHash);
 if(location.hash)goToHash();
@@ -149,7 +152,7 @@ function arrows(el,step){
     }
   });
 }
-function carousel(el){
+function endorsements(el){
   const slides=$$('.slide',el),dots=$$('[data-slide]',el),n=slides.length;
   let index=0;
   function show(i){
@@ -159,47 +162,14 @@ function carousel(el){
     slides.forEach((slide,j)=>{slide.hidden=j!==index});
     dots.forEach((dot,j)=>{if(index===j)dot.setAttribute('aria-current','true');else dot.removeAttribute('aria-current')});
     $('.counter',el).textContent=(index+1)+' / '+n;
-    if(el.classList.contains('reviews')&&from<-$('header').offsetHeight)el.scrollIntoView({block:'start'});
+    if(from<-$('header').offsetHeight)el.scrollIntoView({block:'start'});
   }
   const step=delta=>show(index+delta);
   arrows(el,step);
   swipe($('.slides',el),step);
   dots.forEach((b,j)=>b.addEventListener('click',()=>show(j)));
-  return show;
 }
-carousel($('.reviews'));
-const showGallery=carousel($('.gallery'));
-const lightbox=$('.lightbox'), bigPhoto=$('img',lightbox),caption=$('figcaption',lightbox);
-const gallery=$$('.gallery img').map(img=>[img.getAttribute('src'),img.alt]);
-gallery.push(['assets/tape-out.jpg','My notes after my first silicon tape-out at Edveon Technologies.']);
-let photoIndex=0;
-function showPhoto(index){
-  photoIndex=index;
-  bigPhoto.src=gallery[index][0];bigPhoto.alt=gallery[index][1];caption.textContent=bigPhoto.alt;
-  $('.controls',lightbox).hidden=index===3;
-  $('.counter',lightbox).textContent=(index+1)+' / 3';
-}
-function changePhoto(dir){
-  if(photoIndex!==3){showPhoto((photoIndex+dir+3)%3);showGallery(photoIndex)}
-}
-arrows(lightbox,changePhoto);
-swipe(lightbox,changePhoto);
-$$('[data-photo]').forEach(el=>el.addEventListener('click',()=>{
-  showPhoto(Number(el.dataset.photo));lightbox.showModal();
-}));
-lightbox.addEventListener('close',()=>{
-  if(photoIndex!==3) {
-    const photo=$('.photo-link:not([hidden])');
-    if(photo)photo.focus({preventScroll:true});
-  }
-});
-$('.close-view').addEventListener('click',()=>lightbox.close());
-lightbox.addEventListener('click',e=>{
-  if(e.target===lightbox){
-    const {left,top,bottom,right}=lightbox.getBoundingClientRect();
-    if(e.clientX<left||e.clientX>right||e.clientY<top||e.clientY>bottom)lightbox.close();
-  }
-});
+endorsements($('.reviews'));
 
 // Native horizontal scrolling keeps the article rail responsive on phones.
 $$('.milestone').forEach(article=>{
@@ -229,7 +199,7 @@ if('IntersectionObserver' in window&&!motion.matches){
   const reveal=new IntersectionObserver(entries=>entries.forEach(({target,isIntersecting})=>{
     if(isIntersecting){target.classList.add('arrive');reveal.unobserve(target)}
   }),{threshold:.05});
-  $$('.about-row,.clients,.table-panel,.more-work,.credential,.milestone,.connect').forEach(el=>reveal.observe(el));
+  $$('.about-row,.table-panel,.more-work,.credential,.milestone,.connect').forEach(el=>reveal.observe(el));
 }
 
 let copyTimer;

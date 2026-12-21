@@ -1,6 +1,6 @@
 # Design system
 
-[Handoff](CHATGPT_HANDOFF.md) · [Stylesheet](../portfolio-v18.css) · [Assets](ASSET_GUIDE.md)
+[Handoff](CHATGPT_HANDOFF.md) · [Stylesheet](../portfolio-v20.css) · [Assets](ASSET_GUIDE.md)
 
 ## Four palettes
 
@@ -13,7 +13,7 @@ Corporate Hybrid is the initial choice on every new visit. A manual change appli
 | Professional Hybrid | `hybrid` | `#081523` | `#58e6c9` | `#ffffff` | `#006d65` |
 | Midnight Navy | `midnight` | `#081523` | `#58e6c9` | `#091626` | `#58e6c9` |
 
-`.hero-colors` maps local text, button and line variables to the hero palette. Use `--accent` for body icons, the waveform marker, active controls and title punctuation. The corporate pair intentionally uses two blues so accents stay legible on navy and white. LinkedIn buttons use brand blue. Client marks show original colors on both hybrids. Dark modes use light marks with a color reveal on hover-capable devices.
+`.hero-colors` maps local text, button and line variables to the hero palette. Use `--accent` for body icons, the waveform marker, active controls and title punctuation. The corporate pair intentionally uses two blues so accents stay legible on navy and white. LinkedIn buttons use brand blue. Milestone illustrations use navy and cyan with a mint highlight. Use neutral artwork for professional collaborations.
 
 ## Typography and layout
 

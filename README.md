@@ -2,7 +2,7 @@
 
 **Senior Design Verification Engineer** at Edveon Technologies · Chennai, India
 
-I verify ASIC and SoC designs using SystemVerilog, UVM and formal methods. At Edveon, I lead functional verification of APB-connected blocks in a SoC security subsystem.
+I verify ASIC and SoC designs using SystemVerilog, UVM and formal methods. At Edveon, I lead functional verification work from test planning to coverage closure.
 
 A register can read back the value I wrote even when the block ignores it. I pair UVM register sequences with assertions to check both the stored value and the behavior it should trigger.
 
@@ -13,12 +13,14 @@ A register can read back the value I wrote even when the block ignores it. I pai
 | Design | Verification question | How I check it |
 | --- | --- | --- |
 | Automotive power ICs | How does the regulator respond when voltage drops or current spikes? | I inject faults into mixed-signal models and trace the response through the RTL. |
-| Battery management systems | Can a self-test fault reach the safety logic? | I combine constrained-random simulation with formal connectivity checks in JasperGold. |
-| Die-to-die interfaces | How do timing and control logic interact across dies? | I use directed and randomized SystemVerilog tests on a Bunch of Wires (BoW) link. |
+| Battery safety | Can a fault reach the safety logic? | I combine constrained-random simulation with formal connectivity checks in JasperGold. |
+| Interface timing | Where does a transfer go out of sequence? | I vary transaction timing in simulation and compare waveforms on both sides of the interface. |
 
 ## How I debug
 
 When a regression fails, I trace the waveform back to the first point where the observed behavior differs from the specification. I work with the RTL and modeling teams to isolate the cause, then use assertions and coverage to check the fix.
+
+To request my résumé, [get in touch](https://kaushikasreea.github.io/#contact).
 
 **Languages and methods** · SystemVerilog, Verilog, C, UVM, UVM RAL, SVA  
 **Tools** · JasperGold, QuestaSim, SimVision, vManager, Git
@@ -31,7 +33,7 @@ When a regression fails, I trace the waveform back to the first point where the 
 | --- | --- |
 | Find the source for a section or interaction | [Architecture](docs/ARCHITECTURE.md) |
 | Adjust colors, typography or the portrait | [Design system](docs/DESIGN_SYSTEM.md) |
-| Locate photos, icons, fonts, logos and the résumé | [Asset guide](docs/ASSET_GUIDE.md) |
+| Locate the portrait, illustrations, icons and fonts | [Asset guide](docs/ASSET_GUIDE.md) |
 | Test, publish or revert an update | [Maintenance](docs/MAINTENANCE.md) |
 | Plan the next addition | [Roadmap](docs/ROADMAP.md) |
 

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 224" width="640" height="224" fill="none">
+  <title>International engineering exchange</title>
+  <defs>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="8" r="1" fill="#8ebfff" opacity=".2"/>
+    </pattern>
+    <radialGradient id="light">
+      <stop stop-color="#224c84"/><stop offset="1" stop-color="#101b36"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#bdeaff"/><stop offset=".52" stop-color="#42c5ff"/><stop offset="1" stop-color="#5ce0c9"/>
+    </linearGradient>
+    <g id="point">
+      <circle r="13" fill="#58e6c9" opacity=".14"/>
+      <circle r="7" fill="#101b36" stroke="#58e6c9" stroke-width="1.8"/>
+      <circle r="3" fill="#c2fff0"/>
+    </g>
+  </defs>
+  <path fill="#101b36" d="M0 0h640v224H0z"/>
+  <ellipse cx="320" cy="112" rx="288" ry="195" fill="url(#light)"/>
+  <path d="M0 0h640v224H0z" fill="url(#grid)"/>
+  <path d="M26 30h12m-6-6v12m570-6h12m-6-6v12M26 194h12m-6-6v12m570-6h12m-6-6v12" stroke="#87cfff" opacity=".65"/>
+  <g stroke="#56b1ef" stroke-width="1.3" opacity=".55">
+    <path d="M0 80h82l22 22h60l27-27h48M0 128h66l19-19h27m-112 43h118l22-22h79M640 87h-79l-22 22h-45l-24 24h-61M640 151h-117l-25 25h-79m221-115H492l-22 22h-40"/>
+    <circle cx="112" cy="109" r="3"/><circle cx="219" cy="130" r="3"/><circle cx="419" cy="176" r="3"/><circle cx="430" cy="83" r="3"/>
+  </g>
+  <g transform="translate(320 112) rotate(-17)">
+    <circle r="99" stroke="#62c5fd" opacity=".45" stroke-width="1.5" stroke-dasharray="2 6"/>
+    <circle r="83" fill="#0f294f" stroke="url(#edge)" stroke-width="2"/>
+    <g stroke="#5fbef9" stroke-width="1.25" opacity=".63">
+      <ellipse rx="61" ry="83"/><ellipse rx="29" ry="83"/>
+      <path d="M0-83V83M-83 0H83M-76-33Q0-21 76-33M-76 33Q0 21 76 33M-55-62Q0-50 55-62M-55 62Q0 50 55 62"/>
+    </g>
+    <ellipse rx="146" ry="31" stroke="#52c9ff" stroke-width="1.5" stroke-dasharray="4 5" opacity=".8"/>
+  </g>
+  <path d="M164 102Q218-4 276 76Q367-13 422 134Q456 99 495 109" stroke="#72f2da" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M276 76Q290 190 371 144T495 109" stroke="#e1f8ff" stroke-width="2"/>
+  <use href="#point" x="164" y="102"/><use href="#point" x="276" y="76"/>
+  <use href="#point" x="371" y="144"/><use href="#point" x="422" y="134"/><use href="#point" x="495" y="109"/>
+</svg>
