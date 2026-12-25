@@ -255,10 +255,78 @@
  </div>
 </section>
 <section id="projects" aria-labelledby="projects-title">
+ <div class="wrap section selected-work">
+  <div class="selected-heading">
+   <p class="kicker"><svg class="icon" aria-hidden="true"><use href="#wave"/></svg>Selected work</p>
+   <h2 id="projects-title">My GitHub Projects<em>.</em></h2>
+   <p>I build these verification projects and share my code as <a href="https://github.com/kaushikasreea" target="_blank" rel="noopener noreferrer">@kaushikasreea</a>.</p>
+  </div>
+  <article class="riscv-feature">
+   <div class="feature-copy">
+    <p class="feature-name">RISC-V Formal SVA Suite</p>
+    <h3>Can a write go to the wrong address?</h3>
+    <p>I added a bug that moves a write address by four bytes while memory is busy. My assertions check that the address and data stay fixed until the write is accepted.</p>
+    <div class="feature-tags" aria-label="Tools and methods"><span>SystemVerilog</span><span>SVA</span><span>SymbiYosys</span></div>
+    <a class="btn feature-link" href="https://github.com/kaushikasreea/riscv-formal-sva-suite" target="_blank" rel="noopener noreferrer">View on GitHub<svg class="icon" aria-hidden="true"><use href="#open"/></svg></a>
+   </div>
+   <div class="project-demo" aria-label="Illustrative memory handshake">
+    <div class="demo-toolbar">
+     <div class="demo-modes" role="group" aria-label="Project illustration mode">
+      <button type="button" class="demo-mode" data-demo-mode="waveform" aria-pressed="true">Waveform</button>
+      <button type="button" class="demo-mode" data-demo-mode="code" aria-pressed="false">Code tour</button>
+     </div>
+    </div>
+    <div class="demo-waveform" data-demo-panel="waveform">
+     <div class="demo-switches" role="group" aria-label="Waveform scenario">
+      <button type="button" data-wave-choice="expected" aria-pressed="false">Expected</button>
+      <button type="button" data-wave-choice="bug" aria-pressed="true">Seeded bug</button>
+     </div>
+     <div class="timing" role="img" aria-label="Timing diagram: Idle, Wait, Accept. mem_valid: 0, 1, 1. mem_ready: 0, 0, 1. mem_addr: dash, 0x1000, 0x1004.">
+      <div class="timing-head"><span aria-hidden="true"></span><span>Idle</span><span>Wait</span><span>Accept</span></div>
+      <div class="signal-row valid-row">
+       <span class="signal-name">mem_valid</span>
+       <div class="signal-track"><span>0</span><span>1</span><span>1</span><svg viewBox="0 0 300 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22H100V6H300"/></svg></div>
+      </div>
+      <div class="signal-row ready-row">
+       <span class="signal-name">mem_ready</span>
+       <div class="signal-track"><span>0</span><span>0</span><span>1</span><svg viewBox="0 0 300 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 22H200V6H300"/></svg></div>
+      </div>
+      <div class="signal-row address-row">
+       <span class="signal-name">mem_addr</span>
+       <div class="address-values"><span>—</span><span>0x1000</span><span data-address-value>0x1004</span></div>
+      </div>
+     </div>
+     <p class="demo-caption" data-wave-caption aria-live="polite">Illustration · The address shifts by four bytes.</p>
+    </div>
+    <div class="demo-code" data-demo-panel="code" hidden>
+     <div class="demo-switches" role="group" aria-label="Code tour excerpt">
+      <button type="button" data-code-choice="assertion" aria-pressed="true">Assertion</button>
+      <button type="button" data-code-choice="bug" aria-pressed="false">Seeded bug</button>
+     </div>
+     <figure class="code-excerpt" data-code-excerpt="assertion">
+      <pre><code>if ($past(mem_valid) &amp;&amp; !$past(mem_ready)) begin
+    assert (mem_valid);
+    <span class="code-highlight">assert (mem_addr  == $past(mem_addr));</span>
+    assert (mem_wdata == $past(mem_wdata));
+    assert (mem_wstrb == $past(mem_wstrb));
+end</code></pre>
+      <figcaption><a href="https://github.com/kaushikasreea/riscv-formal-sva-suite/blob/main/formal/riscv_formal_props.sv#L27-L32" target="_blank" rel="noopener noreferrer">Assertion · formal/riscv_formal_props.sv, lines 27–32<svg class="icon" aria-hidden="true"><use href="#open"/></svg></a></figcaption>
+     </figure>
+     <figure class="code-excerpt" data-code-excerpt="bug" hidden>
+      <pre><code>else if (mem_valid &amp;&amp; !mem_ready) begin
+    <span class="code-highlight">mem_addr  &lt;= mem_addr + 32'h4;</span>
+end</code></pre>
+      <figcaption><a href="https://github.com/kaushikasreea/riscv-formal-sva-suite/blob/main/rtl/wrapper.sv#L35-L37" target="_blank" rel="noopener noreferrer">Seeded bug · rtl/wrapper.sv, lines 35–37<svg class="icon" aria-hidden="true"><use href="#open"/></svg></a></figcaption>
+     </figure>
+    </div>
+    <p class="demo-note">Illustrative memory-handshake model; not a real trace, proof result or complete processor verification.</p>
+   </div>
+  </article>
+ </div>
  <div class="wrap section work-grid">
   <div class="work-heading">
-   <p class="kicker"><svg class="icon" aria-hidden="true"><use href="#wave"/></svg>Selected work</p>
-   <h2 id="projects-title">Verification projects<em>.</em></h2>
+   <p class="kicker"><svg class="icon" aria-hidden="true"><use href="#wave"/></svg>By domain</p>
+   <h2>Verification projects<em>.</em></h2>
    <p>I start with a question about what the hardware should do. These examples show how I turn that question into a test and investigate an unexpected result.</p>
    <button type="button" class="all-projects btn" aria-controls="project-list" aria-expanded="false">Expand all projects</button>
   </div>

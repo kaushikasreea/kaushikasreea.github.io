@@ -53,6 +53,10 @@ The V19 migration moved the static site to the repository root, added the canoni
 - Updated `index.html`, `portfolio-v20.css`, `portfolio-v20.js`, assets, README, contributor guides and `check_site.py`. The archive ledger retains the original byte counts and fingerprints with neutral labels for retired media.
 - Checked responsive layouts from 320 to 1920 pixels and tested themes, topic links, disclosures, recommendations, article navigation and contact controls in Chrome. See [deployment history](https://github.com/kaushikasreea/kaushikasreea.github.io/actions) for the Pages run and associated commit.
 
+## 25 December 2026 · Single-project feature
+
+Added one GitHub project card before the existing domain examples in `#projects`. The static waveform and source excerpts contrast an expected memory handshake with a seeded address bug, with explicit illustration limits and links to the supplied source lines; no runtime fetch or dependency was added. Verified the site checker, JavaScript syntax, responsive widths from 320 px, both demo modes and their toggles, keyboard activation, themes and existing project accordion locally.
+
 ## Future entries
 
 Record the request, changed files, verification and deployment for each release. Preserve the historical fingerprints.
