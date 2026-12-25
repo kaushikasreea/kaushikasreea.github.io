@@ -16,7 +16,7 @@ A ZIP gives the assistant a snapshot. Publishing to this repository needs a coll
 
 ## What matters to the visitor
 
-**View Projects** takes the reader to verification questions grouped by topic. Start with the difference between reading back a register and checking its effect. Preserve the practical examples, professional qualifications and source links. Visitors request a résumé by email.
+**View Projects** opens Kaushika’s GitHub work, starting with the RISC-V Formal SVA Suite. The waveform illustrates a memory write and the code tour links to the source. The verification questions grouped by topic follow, starting with register readback. Preserve the practical examples, professional qualifications and source links. Visitors request a résumé by email.
 
 ## Pick the right starting point
 

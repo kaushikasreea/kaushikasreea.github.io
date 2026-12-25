@@ -114,6 +114,32 @@ bulk.addEventListener('click',()=>{
   syncButton();
 });
 syncButton();
+const demo=$('.project-demo');
+if(demo){
+  const demoModes=$$('[data-demo-mode]',demo),demoPanels=$$('[data-demo-panel]',demo);
+  demoModes.forEach(button=>button.addEventListener('click',()=>{
+    const mode=button.dataset.demoMode;
+    demoModes.forEach(option=>option.setAttribute('aria-pressed',String(option===button)));
+    demoPanels.forEach(panel=>{panel.hidden=panel.dataset.demoPanel!==mode});
+  }));
+  const waveChoices=$$('[data-wave-choice]',demo),address=$('[data-address-value]',demo),waveCaption=$('[data-wave-caption]',demo);
+  waveChoices.forEach(button=>button.addEventListener('click',()=>{
+    const expected=button.dataset.waveChoice==='expected';
+    waveChoices.forEach(option=>option.setAttribute('aria-pressed',String(option===button)));
+    address.textContent=expected?'0x1000':'0x1004';
+    address.classList.toggle('expected',expected);
+    $('.timing',demo).setAttribute('aria-label',`Timing diagram: Idle, Wait, Accept. mem_valid: 0, 1, 1. mem_ready: 0, 0, 1. mem_addr: dash, 0x1000, ${address.textContent}.`);
+    waveCaption.textContent=expected
+      ?'Illustration · The address holds until acceptance.'
+      :'Illustration · The address shifts by four bytes.';
+  }));
+  const codeChoices=$$('[data-code-choice]',demo),codeExcerpts=$$('[data-code-excerpt]',demo);
+  codeChoices.forEach(button=>button.addEventListener('click',()=>{
+    const excerpt=button.dataset.codeChoice;
+    codeChoices.forEach(option=>option.setAttribute('aria-pressed',String(option===button)));
+    codeExcerpts.forEach(figure=>{figure.hidden=figure.dataset.codeExcerpt!==excerpt});
+  }));
+}
 function openLinkedItem(hash){
   const item=assignments.find(a=>hash==='#'+a.id);
   if(item){displayOne(item);return item}

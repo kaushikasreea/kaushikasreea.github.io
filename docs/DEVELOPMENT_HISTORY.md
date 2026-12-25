@@ -53,6 +53,12 @@ The V19 migration moved the static site to the repository root, added the canoni
 - Updated `index.html`, `portfolio-v20.css`, `portfolio-v20.js`, assets, README, contributor guides and `check_site.py`. The archive ledger retains the original byte counts and fingerprints with neutral labels for retired media.
 - Checked responsive layouts from 320 to 1920 pixels and tested themes, topic links, disclosures, recommendations, article navigation and contact controls in Chrome. See [deployment history](https://github.com/kaushikasreea/kaushikasreea.github.io/actions) for the Pages run and associated commit.
 
+## 25 December 2026 · Single-project feature
+
+Added the [RISC-V Formal SVA Suite](https://github.com/kaushikasreea/riscv-formal-sva-suite) before the existing domain examples in `#projects`. Visitors can compare the expected memory write with a seeded address bug and follow the code excerpts to their source. The illustration runs locally.
+
+Aligned the cycle labels, signals and addresses on one grid after the desktop labels drifted left. Tested both views at 15 viewport widths from 320 to 1920 pixels, plus keyboard activation, four themes, project links and the existing topic controls. The site checker and JavaScript syntax check passed. See [PR #1](https://github.com/kaushikasreea/kaushikasreea.github.io/pull/1) for the changes.
+
 ## Future entries
 
 Record the request, changed files, verification and deployment for each release. Preserve the historical fingerprints.
