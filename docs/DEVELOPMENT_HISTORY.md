@@ -55,7 +55,9 @@ The V19 migration moved the static site to the repository root, added the canoni
 
 ## 25 December 2026 · Single-project feature
 
-Added one GitHub project card before the existing domain examples in `#projects`. The static waveform and source excerpts contrast an expected memory handshake with a seeded address bug, with explicit illustration limits and links to the supplied source lines; no runtime fetch or dependency was added. Verified the site checker, JavaScript syntax, responsive widths from 320 px, both demo modes and their toggles, keyboard activation, themes and existing project accordion locally.
+Added the [RISC-V Formal SVA Suite](https://github.com/kaushikasreea/riscv-formal-sva-suite) before the existing domain examples in `#projects`. Visitors can compare the expected memory write with a seeded address bug and follow the code excerpts to their source. The illustration runs locally.
+
+Aligned the cycle labels, signals and addresses on one grid after the desktop labels drifted left. Tested both views at 15 viewport widths from 320 to 1920 pixels, plus keyboard activation, four themes, project links and the existing topic controls. The site checker and JavaScript syntax check passed. See [PR #1](https://github.com/kaushikasreea/kaushikasreea.github.io/pull/1) for the changes.
 
 ## Future entries
 

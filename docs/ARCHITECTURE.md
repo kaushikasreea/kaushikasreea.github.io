@@ -32,7 +32,9 @@ Search for an ID in `index.html`. The JS scroll tracker uses `main > section`. K
 
 **Header and theme.** `navState` and `themeState` update menu state, focus and accessibility attributes. `applyTheme` matches a `data-choice` and updates the root attribute, checked item, button label and browser color. The initial value comes from HTML. A persisted `pageshow` reapplies the default. `spy` updates the current location and shows the return arrow after 250 pixels.
 
-**Projects.** `displayOne` handles selection by summary or topic URL. The bulk button expands and collapses all items. The summary handler maintains scroll position. Old links with an unknown fragment fall back to the project list.
+**Projects.** The featured GitHub project appears before `#project-list`. The waveform and code tour use local content and buttons inside `.project-demo`. The cycle labels, signals and addresses share the same grid. When updating the excerpts, check the linked source lines and the accessible timing description.
+
+`displayOne` handles selection by summary or topic URL. The bulk button expands and collapses all topics. The summary handler maintains scroll position. Old links with an unknown fragment fall back to the projects section.
 
 | Old fragment | Current destination |
 | --- | --- |
