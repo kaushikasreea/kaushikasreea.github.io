@@ -4,7 +4,7 @@
 
 ## Next content decision
 
-Keep the four Technical perspectives cards until Kaushika has original, public work ready to show. The planned replacement is a small selection of her own repositories. An empty repository or a “coming soon” card would take attention away from existing verification work.
+Keep the three Technical perspectives cards until Kaushika has original, public work ready to show. The planned replacement is a small selection of her own repositories. An empty repository or a “coming soon” card would take attention away from existing verification work.
 
 A useful first entry would let a reader understand and reproduce one verification result. Use a personal example with permission to publish every file. Include a question, a short description of what Kaushika built, a runnable test command, expected output and a link to the specific repository or release. Keep employer code, proprietary waveforms and client-specific data out of the example.
 

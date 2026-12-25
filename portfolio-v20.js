@@ -203,15 +203,29 @@ $$('.milestone').forEach(article=>{
   link.setAttribute('aria-label',link.textContent.trim()+' – '+$('h3,h4',article).textContent.trim());
 });
 const writing=$('.writing'),rail=$('.post-window'),papers=$$('.paper');
+const articleControls=$('.controls',writing);
 function articleLayout(){
   const stride=papers[1].getBoundingClientRect().left-papers[0].getBoundingClientRect().left;
   const count=Math.max(1,Math.round(rail.clientWidth/stride));
   return {stride,count,first:Math.round(rail.scrollLeft/stride),last:Math.max(0,papers.length-count)};
 }
 function updateRange(){
-  const {first,count}=articleLayout();
+  const {first,count,last}=articleLayout();
+  if(!last)return;
   const range=(count===1?first+1:(first+1)+'–'+Math.min(papers.length,first+count))+' / '+papers.length;
   if($('.counter',writing).textContent!==range)$('.counter',writing).textContent=range;
+}
+function syncArticleControls(){
+  const {last}=articleLayout();
+  articleControls.hidden=!last;
+  if(last){
+    writing.tabIndex=0;
+    writing.setAttribute('aria-roledescription','carousel');
+    updateRange();
+  }else{
+    writing.removeAttribute('tabindex');
+    writing.removeAttribute('aria-roledescription');
+  }
 }
 arrows(writing,delta=>{
   const {stride,first,last}=articleLayout();
@@ -219,8 +233,8 @@ arrows(writing,delta=>{
   rail.scrollTo({left:i*stride,behavior:motion.matches?'instant':'smooth'});
 });
 rail.addEventListener('scroll',updateRange,{passive:true});
-window.addEventListener('resize',updateRange);
-updateRange();
+window.addEventListener('resize',syncArticleControls);
+syncArticleControls();
 if('IntersectionObserver' in window&&!motion.matches){
   const reveal=new IntersectionObserver(entries=>entries.forEach(({target,isIntersecting})=>{
     if(isIntersecting){target.classList.add('arrive');reveal.unobserve(target)}

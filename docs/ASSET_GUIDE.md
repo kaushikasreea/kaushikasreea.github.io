@@ -20,7 +20,7 @@ The live SVG definitions are in [index.html](../index.html). Edit those definiti
 
 | Source | Use and replacement details |
 | --- | --- |
-| [kaushika-v14.webp](../assets/kaushika-v14.webp) | Transparent 1,086 × 1,448 portrait. Referenced by image preload, `og:image`, the hero SVG image and four post avatars. For the approved contrast and fabric treatment see [the filter notes](DESIGN_SYSTEM.md). |
+| [kaushika-v14.webp](../assets/kaushika-v14.webp) | Transparent 1,086 × 1,448 portrait. Referenced by image preload, `og:image`, the hero SVG image and three post avatars. For the approved contrast and fabric treatment see [the filter notes](DESIGN_SYSTEM.md). |
 | [ks-v9.svg](../assets/ks-v9.svg) | Transparent browser icon with a dark-tab media query. The page logo uses the separate inline `#logo` symbol. |
 
 ## Professional highlights
@@ -29,8 +29,7 @@ The live SVG definitions are in [index.html](../index.html). Edit those definiti
 | --- | --- |
 | [exchange.svg](../assets/exchange.svg) | Decorative network globe for the engineering exchange. |
 | [signoff.svg](../assets/signoff.svg) | Decorative chip and checkmark for verification planning. |
-| [formal.jpg](../assets/formal.jpg) · 800 × 1,067 | Book image in the first Technical perspectives card. |
-| [three-cs.jpg](../assets/three-cs.jpg) · 800 × 800 | Original illustration in the second card. The other two cards use linked previews. |
+| [formal.jpg](../assets/formal.jpg) · 800 × 1,067 | Book image in the first Technical perspectives card. The other two cards use linked previews. |
 
 Use descriptive alt text for meaningful images and empty alt text for decorative artwork. Review media and metadata for sensitive details. Keep the original source links with the posts. The licenses below apply to fonts only.
 

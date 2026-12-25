@@ -21,7 +21,7 @@ Visit [localhost](http://127.0.0.1:8000/). Stop the server with Ctrl+C. On Windo
 | Project | Use a neutral subject in `#project-list`. Give the question, actions and tools. Omit engagement counts, proprietary identifiers, architecture details and internal results. Review About, metadata and README together. |
 | Endorsement | Keep the original wording, a professional role and the LinkedIn source. Confirm public use. Check `.quote.slide` labels, visible state, counter and zero-based `data-slide` controls. |
 | Milestone | Use neutral illustrations. Keep source links on LinkedIn. Check file metadata, alt text, hostnames and paths before publication. |
-| LinkedIn or email | Check both profile buttons, six recommendation sources, seven activity links and README. Keep the contact, copy and request addresses synchronized. |
+| LinkedIn or email | Check both profile buttons, six recommendation sources, six activity links and README. Keep the contact, copy and request addresses synchronized. |
 | Résumé | Keep the file private. Verify that the header area and footer open an email request with the same subject. |
 | Theme or artwork | Change CSS tokens or the inline SVG. Review the [palette and portrait](DESIGN_SYSTEM.md) and regenerate the visual references if needed. |
 | File revision | Follow the current tags in `index.html`. CSS and JavaScript revisions are independent. If renaming, change every reference including preload, Open Graph, documentation and CSS URLs. |

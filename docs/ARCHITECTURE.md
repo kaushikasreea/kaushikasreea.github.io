@@ -25,7 +25,7 @@ Search for an ID in `index.html`. The JS scroll tracker uses `main > section`. K
 | `#projects` | Topic links open `#registers`, `#power`, `#safety`, `#coverage` and `#interfaces`. Design and testbench work uses `#training` and `#internship`. |
 | `#endorsements` | Six LinkedIn excerpts with role-based attribution and source links. Arrows, swipe, keyboard and dots share a live counter. |
 | `#certifications` and `#education` | Separate credential areas, certification first. One certificate and two education cards at handover. |
-| `#highlights` | Two illustrated milestones and a scrolling rail of four articles. |
+| `#highlights` | Two illustrated milestones and three Technical perspectives cards. Navigation appears when the cards need more than one screen. |
 | `#contact` | Email, copy control, LinkedIn and GitHub. Both `.resume-request` links open the same email address with a subject. |
 
 ## Interaction contracts

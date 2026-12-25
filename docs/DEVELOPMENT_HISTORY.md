@@ -59,6 +59,10 @@ Added the [RISC-V Formal SVA Suite](https://github.com/kaushikasreea/riscv-forma
 
 Aligned the cycle labels, signals and addresses on one grid after the desktop labels drifted left. Tested both views at 15 viewport widths from 320 to 1920 pixels, plus keyboard activation, four themes, project links and the existing topic controls. The site checker and JavaScript syntax check passed. See [PR #1](https://github.com/kaushikasreea/kaushikasreea.github.io/pull/1) for the changes.
 
+## 25 December 2026 · Technical perspectives
+
+Removed the second article card and its dedicated image at the owner’s request. The remaining three cards keep their original order and links. Their titles, summaries and links align across the row. The counter and arrows appear only when the cards need horizontal scrolling. Checked layouts from 320 to 1920 pixels, keyboard and button navigation, site structure and JavaScript syntax.
+
 ## Future entries
 
 Record the request, changed files, verification and deployment for each release. Preserve the historical fingerprints.

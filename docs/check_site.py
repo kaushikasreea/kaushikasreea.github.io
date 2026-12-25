@@ -112,7 +112,7 @@ def check_local():
     require("https://github.com/kaushikasreea" in links, "GitHub profile missing")
     require(links.count(PROFILE) == 2, "Check both LinkedIn buttons")
     posts = [a for a in links if a.startswith("https://www.linkedin.com/feed/update/urn:li:activity:")]
-    require(len(set(posts)) == len(posts) == 7, "Review post targets")
+    require(len(set(posts)) == len(posts) == 6, "Review post targets")
     refs = page.select("a", cls="rec-source")
     require(len(refs) == len(page.select(cls="quote")) == 6 and
             all(a["href"].startswith(PROFILE + "details/recommendations/") for a in refs),
@@ -123,7 +123,8 @@ def check_local():
             "Review photo controls")
     require([a["src"] for a in page.select("img", cls="milestone-art")] ==
             ["assets/exchange.svg", "assets/signoff.svg"], "Review milestone illustrations")
-    require(len(page.select(cls="paper")) >= 2, "Post rail needs two cards or a JS change")
+    require(len(page.select(cls="paper")) == len(page.select("a", cls="post-link")) == 3,
+            "Check the three Technical perspectives cards and links")
     topics = "registers power safety coverage interfaces training internship".split()
     require([a["id"] for a in page.select("details", cls="assignment")] == topics and
             len(page.select("article", cls="project")) == len(topics), "Review public topic links")
