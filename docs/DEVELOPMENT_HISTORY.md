@@ -57,11 +57,20 @@ The V19 migration moved the static site to the repository root, added the canoni
 
 Added the [RISC-V Formal SVA Suite](https://github.com/kaushikasreea/riscv-formal-sva-suite) before the existing domain examples in `#projects`. Visitors can compare the expected memory write with a seeded address bug and follow the code excerpts to their source. The illustration runs locally.
 
-Aligned the cycle labels, signals and addresses on one grid after the desktop labels drifted left. Tested both views at 15 viewport widths from 320 to 1920 pixels, plus keyboard activation, four themes, project links and the existing topic controls. The site checker and JavaScript syntax check passed. See [PR #1](https://github.com/kaushikasreea/kaushikasreea.github.io/pull/1) for the changes.
+Aligned the cycle labels, signals and addresses on one grid after the desktop labels drifted left. Tested both views at 15 viewport widths from 320 to 1920 pixels, plus keyboard activation, four themes, project links and the existing topic controls. The site checker and JavaScript syntax check passed. [PR #1](https://github.com/kaushikasreea/kaushikasreea.github.io/pull/1) merged as [`4cca466`](https://github.com/kaushikasreea/kaushikasreea.github.io/commit/4cca466ba7dbbb43bb1a926dcfc66253f59ee422). [Pages deployed the feature](https://github.com/kaushikasreea/kaushikasreea.github.io/actions/runs/51817521112).
 
 ## 25 December 2026 · Technical perspectives
 
-Removed the second article card and its dedicated image at the owner’s request. The remaining three cards keep their original order and links. Their titles, summaries and links align across the row. The counter and arrows appear only when the cards need horizontal scrolling. Checked layouts from 320 to 1920 pixels, keyboard and button navigation, site structure and JavaScript syntax.
+Removed “The three C’s of verification” and its dedicated image in [`dacbc9e`](https://github.com/kaushikasreea/kaushikasreea.github.io/commit/dacbc9e3f8469b9506534dbbdf47779ea8d1f624). The remaining three cards keep their original order and links. Their titles, summaries and links align across the row. The counter and arrows appear only when the cards need horizontal scrolling. Checked layouts from 320 to 1920 pixels, keyboard and button navigation, site structure and JavaScript syntax. [Pages deployed the three cards](https://github.com/kaushikasreea/kaushikasreea.github.io/actions/runs/51818632648).
+
+[`8f25552`](https://github.com/kaushikasreea/kaushikasreea.github.io/commit/8f2555252114159717ca225a69beca7bc6f6a6e0) added version tags to the CSS and JavaScript URLs in `index.html` so returning visitors receive the matching layout and controls. The refresh procedure is in [Maintenance](MAINTENANCE.md). [Pages deployed the versioned links](https://github.com/kaushikasreea/kaushikasreea.github.io/actions/runs/51818876428).
+
+## 26 December 2026 · Contact and hero wording
+
+- [`b00bb65`](https://github.com/kaushikasreea/kaushikasreea.github.io/commit/b00bb65fbdaad01c010f3558d40137bea4641298) removed the resume offer from the Contact sentence to keep the invitation about verification. Both email links now read **Request Resume**. Their destinations stayed the same. [Contact deployment](https://github.com/kaushikasreea/kaushikasreea.github.io/actions/runs/51914411978).
+- [`c2d11f4`](https://github.com/kaushikasreea/kaushikasreea.github.io/commit/c2d11f40f5b13d5741782b70cd9673a5bfe08b7a) changed “timing changes” to “a timing violation” in the hero to name the condition being tested. [Hero deployment](https://github.com/kaushikasreea/kaushikasreea.github.io/actions/runs/51963184894).
+
+Both edits touched only `index.html`. Local site and JavaScript syntax checks passed. After each deployment, all 15 public site files matched the checkout. Checked the updated copy on desktop and at phone widths of 320 and 360 pixels for Contact and 360 and 390 pixels for the hero.
 
 ## Future entries
 

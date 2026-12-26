@@ -2,16 +2,18 @@
 
 [Handoff](CHATGPT_HANDOFF.md) · [Current projects](https://kaushikasreea.github.io/#projects)
 
-## Next content decision
+## Adding another GitHub project
 
-Keep the three Technical perspectives cards until Kaushika has original, public work ready to show. The planned replacement is a small selection of her own repositories. An empty repository or a “coming soon” card would take attention away from existing verification work.
+**My GitHub Projects** already features the [RISC-V Formal SVA Suite](https://github.com/kaushikasreea/riscv-formal-sva-suite) in `#projects`. The three Technical perspectives articles remain in `#highlights`. The current site has no placeholder projects.
 
-A useful first entry would let a reader understand and reproduce one verification result. Use a personal example with permission to publish every file. Include a question, a short description of what Kaushika built, a runnable test command, expected output and a link to the specific repository or release. Keep employer code, proprietary waveforms and client-specific data out of the example.
+The design for additional work keeps one featured project. For example, five approved repositories would mean one feature followed by four compact cards before the domain examples. Each card would have a project-specific image or diagram, a title, a two-line explanation of the verification question and method, and a **View on GitHub** link. Omit a separate “More Projects” heading. This layout is a proposal for future additions.
 
-## When replacing Technical perspectives
+Use Kaushika’s own public examples with permission to publish the material. Check the repository link and, where available, the command and expected result a visitor can use to reproduce the example. Keep employer code, proprietary waveforms and client-specific data private.
 
-1. Keep the engineering exchange and verification planning cards inside `#highlights`. Replace only the writing rail if the owner still wants that swap.
-2. Update `.writing`, `.post-window`, `.paper` and the related CSS. The existing range calculation assumes two or more cards. A single project can use a static card.
+## If the owner later retires Technical perspectives
+
+1. Keep the engineering exchange and verification planning cards inside `#highlights`. Leave `#projects` intact.
+2. Update `.writing`, `.post-window`, `.paper` and the related CSS. The existing range calculation assumes two or more cards.
 3. Remove or guard `articleLayout`, `updateRange`, the article arrow binding and the scroll and resize listeners if retiring the rail. Verify email copy and the endorsement controls still work.
 4. Check for unused post media and update [the inventory](ASSET_GUIDE.md) and link checks. Use the [release checklist](MAINTENANCE.md).
 
